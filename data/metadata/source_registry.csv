@@ -1,1 +1,6 @@
 source_id,publisher,report_title,period_end,publication_date,source_url,local_path,sha256,access_date,verification_status,notes
+IRA_2025Q1,IRA,First Quarter 2025 Industry Release,2025-03-31,,https://ira.go.ke/assets/file/360e7875-quarter-1-2025-industry-release.pdf,data/raw/ira/IRA_2025Q1.pdf,,2026-12-07,text_reviewed,"85 PDF pages; tables 2 20 and 21 transcribed; original PDF bytes not acquired"
+IRA_2024Q1,IRA,First Quarter 2024 Industry Release,2024-03-31,,https://www.ira.go.ke/assets/file/fddd0dbf-quarter-1-2024-industry-release.pdf,data/raw/ira/IRA_2024Q1.pdf,,2026-12-07,text_reviewed,"72 PDF pages; report structure inspected; original PDF bytes not acquired"
+IRA_2025Q2,IRA,Second Quarter 2025 Industry Release,2025-06-30,,https://www.ira.go.ke/resource/quarter-2-2025-industry-release/,,,2026-12-07,landing_page_only,"Download link inaccessible in current browser"
+IRA_2025Q4,IRA,Fourth Quarter 2025 Industry Release,2025-12-31,,https://ira.go.ke/lib.html?f=quarter-4-2025-industry-release,,,2026-12-07,pending_verification,"User-supplied link; could not access report"
+IRA_2026Q1,IRA,First Quarter 2026 Industry Release,2026-03-31,,https://ira.go.ke/lib.html?f=quarter-1-2026-industry-release,,,2026-12-07,pending_verification,"User-supplied link; could not access report"
